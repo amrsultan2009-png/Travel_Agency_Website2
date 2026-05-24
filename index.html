@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+  <!-- Header -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExploreEase , BOOK NOW</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+
+
+  <!-- Body section  -->
+
+  <body>
+    <header>
+      <div id="menu-bar" class="fas fa-bars"></div>
+
+      <a href="#" class="logo"><span>Explore</span>Ease</a>
+
+      <nav class="navbar">
+        <a href="#home">home</a>
+        <a href="#book">book</a>
+        <a href="#packages">packages</a>
+        <a href="#service">services</a>
+        <a href="#review">review</a>
+        <a href="#contact">contact</a>
+      </nav>
+
+      <div class="icons">
+        <!-- <i class="fas fa-search" id="search-btn"></i> -->
+        <i class="fas fa-user" id="login-btn"></i>
+      </div>
+
+      <!-- <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here..." />
+        <label for="search-bar" class="fas fa-search"></label>
+      </form> -->
+    </header>
+
+    <!-- Login Form -->
+    <div class="login-form-container">
+      <i class="fas fa-times" id="form-close"></i>
+
+      <form action="">
+        <h3>login</h3>
+        <input
+          type="email"
+          id="email"
+          class="box"
+          placeholder="enter your email"
+        />
+        <input type="password" class="box" placeholder="enter your  password" />
+        <input type="submit" value="login now" class="btn" />
+        <h1></h1>
+        <input type="checkbox" id="remember" />
+        <label for="remember">remember this account</label>
+        <p>forget password <a href="#">click here</a></p>
+        <p>don't have an account <a href="#">register now</a></p>
+      </form>
+    </div>
+
+    <!-- Home -->
+    <section class="home" id="home">
+      <div class="content">
+        <h3>adventure is worthwhile</h3>
+        <p>discover new places with us, adventure awaits</p>
+        <a href="#" class="btn">discover more</a>
+      </div>
+      <div class="controls">
+        <span class="vid-btn active" data-src="./292827.mp4"></span>
+        <span
+          class="vid-btn"
+          data-src="./istockphoto-181013019-640_adpp_is.mp4"
+        ></span>
+        <span class="vid-btn" data-src="./145447-787039494_large.mp4"></span>
+        <span class="vid-btn" data-src="./289855_medium.mp4"></span>
+        <span
+          class="vid-btn"
+          data-src="./istockphoto-1499306600-640_adpp_is.mp4"
+        ></span>
+      </div>
+
+      <div class="video-container">
+        <video src="./292827.mp4" id="video-slider" loop autoplay muted></video>
+      </div>
+    </section>
+
+    <!-- Packages -->
+    <section class="book" id="book">
+      <h1 class="heading">
+        <span>P</span>
+        <span>A</span>
+        <span>C</span>
+        <span>k</span>
+        <span>A</span>
+        <span>G</span>
+        <span>E</span>
+        <span>S</span>
+      </h1>
+
+      <div class="book-container">
+        <!-- Book Card 1 -->
+        <div class="book-card">
+
+          <div class="content">
+            <h3>Paris Romantic Escape</h3>
+
+            <p>
+              Enjoy a romantic trip in Paris with luxury hotel stay, Eiffel
+              Tower tour, and Seine River cruise.
+            </p>
+
+            <ul>
+              <li>🏨 5-Star Hotel</li>
+              <li>🗓 5 Days / 4 Nights</li>
+              <li>✨ City Tour Included</li>
+              <li>🍽 Free Breakfast</li>
+            </ul>
+
+            <div class="price">$3200 <span>$5500</span></div>
+
+            <a href="#" class="btn">Book Now</a>
+            
+          </div>
+        </div>
+
+        <!-- Book Card 2 -->
+        <div class="book-card">
+
+          <div class="content">
+            <h3>Tokyo Adventure</h3>
+
+            <p>
+              Discover Tokyo with anime tours, Mount Fuji trip, and modern
+              luxury accommodation.
+            </p>
+
+            <ul>
+              <li>🏨 Premium Hotel</li>
+              <li>🗓 7 Days / 6 Nights</li>
+              <li>⛰ Mount Fuji Tour</li>
+              <li>🚖 Airport Transfer</li>
+            </ul>
+
+            <div class="price">$1800 <span>$2200</span></div>
+
+            <a href="#" class="btn">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Book Card 3 -->
+        <div class="book-card">
+          <div class="content">
+            <h3>Bali Tropical Tour</h3>
+
+            <p>
+              Relax in Bali with beach resorts, snorkeling, waterfalls, and
+              island adventures.
+            </p>
+
+            <ul>
+              <li>🏖 Beach Resort</li>
+              <li>🗓 6 Days / 5 Nights</li>
+              <li>🤿 Snorkeling Activities</li>
+              <li>🍹 Free Drinks</li>
+            </ul>
+
+            <div class="price">$999 <span>$1300</span></div>
+
+            <a href="#" class="btn">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Book Card 4 -->
+        <div class="book-card">
+
+          <div class="content">
+            <h3>Dubai Luxury Experience</h3>
+
+            <p>
+              Explore the luxury lifestyle of Dubai with desert safari,
+              Burj Khalifa visit, and premium hotel accommodation.
+            </p>
+
+            <ul>
+              <li>🏨 Luxury 5-Star Hotel</li>
+              <li>🗓 6 Days / 5 Nights</li>
+              <li>🏜 Desert Safari Included</li>
+              <li>🛥 Marina Yacht Tour</li>
+            </ul>
+
+            <div class="price">$3500 <span>$4900</span></div>
+
+            <a href="#" class="btn">Book Now</a>
+          </div>
+        </div>
+
+                <!-- Book Card 5 -->
+        <div class="book-card">
+          <div class="content">
+            <h3>Maldives Honeymoon Escape</h3>
+
+            <p>
+              Experience private water villas, crystal-clear oceans, and a romantic honeymoon getaway in Maldives.
+            </p>
+
+            <ul>
+              <li>🏝 Water Villa Stay</li>
+              <li>🗓 5 Days / 4 Nights</li>
+              <li>❤️ Honeymoon Package</li>
+              <li>🍽 All-Inclusive Meals</li>
+            </ul>
+
+            <div class="price">$4200 <span>$6000</span></div>
+            <a href="#" class="btn">Book Now</a>
+          </div>
+        </div>
+
+
+        <!-- Book Card 7 -->
+        <div class="book-card">
+          <div class="content">
+            <h3>African Safari Adventure</h3>
+
+            <p>
+              Go on a wild safari in Africa and witness lions, elephants, and nature like never before.
+            </p>
+
+            <ul>
+              <li>🦁 Safari Jeep Tour</li>
+              <li>🗓 7 Days / 6 Nights</li>
+              <li>🏕 Luxury Camps</li>
+              <li>🌅 Sunset Safari Drives</li>
+            </ul>
+
+            <div class="price">$2800 <span>$4000</span></div>
+            <a href="#" class="btn">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hotels&& Activities  -->
+    <section class="packages" id="packages">
+      <h1 class="heading">
+        <span>Hotels</span>
+        <span>&&</span>
+        <span>Activities</span>
+      </h1>
+
+      <div class="box-container">
+        <div class="box">
+          <img src="./photo jpg.jpg" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> Paris</h3>
+
+            <a href="./Paris.html" class="btn">More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./pyramids.jfif" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> Cairo</h3>
+
+            <a href="./Cairo.html" class="btn">More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./hawai jpg.jpg" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> HAWAII</h3>
+            <p></p>
+
+            <a href="./hawaii.html" class="btn">More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./roma.webp" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> ROME</h3>
+            <p></p>
+
+            <a href="./Rome.html" class="btn">More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./MADRID.webp" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> MADRID</h3>
+            <p></p>
+
+            <a href="./madrid.html" class="btn">More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./EGYPT.webp" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> SHARM ALSHEIKH</h3>
+            <p></p>
+
+            <a href="./sharm.html" class="btn"> More details</a>
+          </div>
+        </div>
+
+        <div class="box">
+          <img src="./Dubai.webp" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> Dubai</h3>
+            <p></p>
+
+            <a href="./dubai.html" class="btn"> More details</a>
+          </div>
+        </div>
+        <div class="box">
+          <img src="./norwayyy.webp" alt="" />
+          <div class="content">
+            <h3><i class="fas fa map-marker-alt"></i> Norway</h3>
+            <p></p>
+
+            <a href="./Norway.html" class="btn"> More details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="service" id="service">
+      <h1 class="heading">
+        <span>S</span>
+        <span>E</span>
+        <span>R</span>
+        <span>V</span>
+        <span>I</span>
+        <span>C</span>
+        <span>E</span>
+        <span>S</span>
+      </h1>
+
+      <div class="box-cotainer">
+        <div class="box">
+          <i class="fas fa-hotel"></i>
+          <h3>affordable hotels</h3>
+          <p>
+            We help you find comfortable and low-cost lodging , whether you are
+            looking for Luxury stays or Quaint retreats, we provide curated
+            choises to tourists needs and budget.enjoy your vacation with
+            perfect places .
+          </p>
+        </div>
+
+        <div class="box">
+          <i class="fas fa-utensils"></i>
+          <h3>food and drinks</h3>
+          <p>
+            Discover the best local and international resturants ,trying the
+            culture and provide your experiences ,while providing your needs and
+            badget .
+          </p>
+        </div>
+
+        <div class="box">
+          <i class="fas fa-bullhorn"></i>
+          <h3>safety guide</h3>
+          <p>
+            Your safety is our priority, We provide the most important travel
+            tips,local guidelines, and timely updates to support a safe and
+            comfortable journey,Travel with confidence, knowing you are fully
+            prepared for every destination.
+          </p>
+        </div>
+
+        <div class="box">
+          <i class="fas fa-globe-asia"></i>
+          <h3>around the world</h3>
+          <p>With us, you can travel the whole world at lower prices.</p>
+        </div>
+
+        <div class="box">
+          <i class="fas fa-plane"></i>
+          <h3>fastest travel</h3>
+          <p>
+            We simplify every part of your travel planning to ensure speed and
+            comfort. From quick booking to well-planned itineraries, our
+            services are designed to maximize your travel time with seamless and
+            efficient experiences.
+          </p>
+        </div>
+
+        <div class="box">
+          <i class="fas fa-hiking"></i>
+          <h3>adventures</h3>
+          <p>
+            We help you find comfortable and affordable lodging. Whether you
+            want luxury stays or peaceful retreats, we offer choices that fit
+            your needs and budget. Enjoy your vacation in the perfect place.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review -->
+    <section class="review" id="review">
+      <h1 class="heading">
+        <span>R</span>
+        <span>E</span>
+        <span>V</span>
+        <span>I</span>
+        <span>E</span>
+        <span>W</span>
+      </h1>
+
+      <div class="review-slider">
+        <div class="wrapped">
+          <div class="slider">
+            <div class="box">
+              <h3>Isak john</h3>
+              <p>The vacation was really good , nothing was missed.</p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>Mohammad jawabra</h3>
+              <p>i liked the different options they give you ,</p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>SALAH AMER</h3>
+              <p>Good prices , Dealing with them was very nice</p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>MOUSA DIABI</h3>
+              <p>my vacation was good but it did not have a lot of options</p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>Ahmad albakry</h3>
+              <p>
+                The Gym in the hotel was very good and the hotel was amazing
+              </p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>alexander sorloth</h3>
+              <p>
+                the packages was amazing , we saved a lot money for other things
+              </p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>joaquin Correa</h3>
+              <p>Everything was perfect, i advice you to choose Rome package</p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="box">
+              <h3>Zain Zidane</h3>
+              <p>
+                my vacation was good the packages was good we had a lot of fun
+              </p>
+              <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <h1 class="heading">
+        <span>c</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+      </h1>
+      <div class="row">
+        <div class="image">
+          <img
+            src="./cartoon-travelling-illustration_7096-279.avif22.avif"
+            alt=""
+          />
+        </div>
+        <form action="">
+          <div class="inputBox">
+            <input type="text" placeholder="name" />
+            <input type="email" placeholder="email" />
+          </div>
+
+          <div class="inputBox">
+            <input type="number" placeholder="number" />
+            <input type="text" placeholder="subject" />
+          </div>
+          <textarea name="message" id="" cols="30" rows="10"></textarea>
+          <input type="submit" class="btn" value="send massege" />
+        </form>
+      </div>
+    </section>
+
+
+    <!-- <section class="brend-container">
+      <h1> ---------------------------------******----------------------------</h1>
+      <div class="swiper-container brand-slider">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="./cafe.webp" alt="" /></div>
+          <div class="swiper-slide"><img src="./20200903_082903.jpg" alt="" /></div>
+          <div class="swiper-slide"><img src="./Colosseum.webp" alt="" /></div>
+          <div class="swiper-slide"><img src="./desert safari.webp" alt="" /></div>
+          <div class="swiper-slide"><img src="" alt="" /></div>
+          <div class="swiper-slide"><img src="" alt="" /></div>
+        </div>
+      </div>
+    </section> -->
+
+    <section class="footer">
+      <div class="box-container">
+        <div class="box">
+          <h3>ABOUT US</h3>
+          <p>
+            We are a webiste that helps you to decide which destinatiom you
+            wanna go by yourself or with your family and give the best places
+            you can visit
+          </p>
+        </div>
+
+        <div class="box">
+          <h3>THE MAIN HEADQUARTERS</h3>
+          <a href="https://en.wikipedia.org/wiki/Palestine" target="_blank"
+            >PALESTINE</a
+          >
+        </div>
+
+        <div class="box">
+          <h3>QUICK LINKS</h3>
+          <a href="#">home</a>
+          <a href="#">book</a>
+          <a href="#">packages</a>
+          <a href="#">services</a>
+          <a href="#">review</a>
+          <a href="#">contact</a>
+        </div>
+      </div>
+    </section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
